@@ -16,6 +16,9 @@ This file tracks all major tracks for the project. Each track has its own detail
   - Krita plugin deployment and enablement diagnostics
   - Live Krita smoke validation and troubleshooting
 
+- [ ] **Track: Read-only conflict detection enrollment**
+  *Link: [./tracks/conflict_detection_20261229/plan.md](./tracks/conflict_detection_20261229/plan.md)*
+
 **Archived Tracks:**
 - [x] ~~Rollback Mechanisms~~ → [archive/rollback_mechanisms_20260405/](./archive/rollback_mechanisms_20260405/)
 - [x] ~~Command History & Replay~~ → [archive/command_history_replay_20260405/](./archive/command_history_replay_20260405/)
